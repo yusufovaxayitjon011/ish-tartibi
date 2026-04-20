@@ -1,0 +1,54 @@
+#body{
+    background-color:black;
+    color: red;
+    display: flex;
+    justify-content: center;
+}
+.to-do-h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.to-do{
+
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: wheat;
+}
+.add-btn{
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 16px;
+    margin-left: 20px;
+    background-color:red;
+    color:white;
+    border: none;
+}
+.add-btn:hover{
+    cursor: pointer;
+}
+.add-btn:active{
+    box-shadow: 2px 2px 2px 2px red;
+}
+.to-do-list{
+margin-top: 35px;
+
+}
+.to-do-list li{
+    font-size: 25px;
+    color: red;
+    margin-top: 15px;
+
+}
+.edit, .delete{
+    font-size: 14px;
+    margin-left: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.edit:hover, .delete:hover{
+    cursor: pointer;
+}
+.inpt{
+    text-align: center  ;
+}
